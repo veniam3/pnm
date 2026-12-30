@@ -1,3 +1,7 @@
+
+> [!CAUTION]
+> THIS SHIT IS SO VIBECODED, USE AT YOUR OWN RISK!!!! but i tested, for vibecode its very stable
+
 # PNM — PipeWire Node Mixer
 
 A lightweight, native Linux node-based audio mixer for **PipeWire** and **WirePlumber**, built with Qt 6 (Widgets) in C++20.
