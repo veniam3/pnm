@@ -1,0 +1,17 @@
+# build output
+build/
+cmake-build-*/
+compile_commands.json
+*.o
+*.so
+*.a
+
+# editor / IDE
+.vscode/
+.idea/
+*.user
+.cache/
+
+# local runtime data
+*.log
+session.json

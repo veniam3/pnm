@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=PNM — PipeWire Node Mixer
+GenericName=PipeWire Audio Mixer
+Comment=Node-based audio mixer and router for PipeWire
+Exec=pnm
+Icon=pnm
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;
+Keywords=pipewire;audio;mixer;eq;equalizer;routing;pnm;
+StartupWMClass=pnm
